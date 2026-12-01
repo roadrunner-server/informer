@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/roadrunner-server/api-plugins/v6 v6.0.0
-	github.com/roadrunner-server/endure/v2 v2.7.0
+	github.com/roadrunner-server/endure/v2 v2.7.2
 	github.com/roadrunner-server/pool/v2 v2.0.0
 	github.com/stretchr/testify v1.12.1
 )
