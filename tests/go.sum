@@ -27,8 +27,8 @@ github.com/pelletier/go-toml/v2 v2.4.3 h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdD
 github.com/pelletier/go-toml/v2 v2.4.3/go.mod h1:2gIqNv+qfxSVS7cM2xJQKtLSTLUE9V8t9Stt+h56mCY=
 github.com/roadrunner-server/api-plugins/v6 v6.0.0 h1:a8s4271vIeN+p7jXi+zsXjjjBPAuQ53Ki9Vf/BBEOyk=
 github.com/roadrunner-server/api-plugins/v6 v6.0.0/go.mod h1:2v4yUK5Kvbvq8C3IkDoBkuamq9h+7i/JLjyf7k1j5JM=
-github.com/roadrunner-server/config/v6 v6.0.1 h1:HczeufBhNe2P7XA7EZ1f9iFA5wpJ4fb8LbfEjOFXLAY=
-github.com/roadrunner-server/config/v6 v6.0.1/go.mod h1:FFS0xGaPdT3tkC9MvBjC7FLEb6zm9HEqoF1M3DVqc4E=
+github.com/roadrunner-server/config/v6 v6.0.2 h1:KUk9xscq+cEgNoRjT1Hadiv00G2ZAdoU2phONPSaCTk=
+github.com/roadrunner-server/config/v6 v6.0.2/go.mod h1:9H74Qxy/ivEYupKgLVOeFUFiMQL1fLXCEbecJapjDl8=
 github.com/roadrunner-server/endure/v2 v2.7.2 h1:3mcYntLfTQqR+HIr5aVZz5giM7lVr+5obYFOxZMddK0=
 github.com/roadrunner-server/endure/v2 v2.7.2/go.mod h1:SUaZ6oGvNMicVjMsMlYicPUJ9cQJ/QW0KBPObs1pOKs=
 github.com/roadrunner-server/errors v1.6.0 h1:0GJfuvv/gYnUckPyNHwDMsu+mGJKnI2yGav6tsSJABQ=
@@ -43,8 +43,8 @@ github.com/roadrunner-server/pool/v2 v2.1.0 h1:asLGZV9dbxD14sZ5t/Eaxf14GUDwqS4xU
 github.com/roadrunner-server/pool/v2 v2.1.0/go.mod h1:UBao66hA43zhBh0rMmPHpcSqYAnGH3+gf15RNvC2TPc=
 github.com/roadrunner-server/rpc/v6 v6.1.0 h1:eNkepCoLpCSuIH+vTyDC3B6Y2XQ0LivANIFp9Rls8+w=
 github.com/roadrunner-server/rpc/v6 v6.1.0/go.mod h1:gFl0MJweCt2jgd55gBrZeM0vQZltii6N20XLMT6MrD0=
-github.com/roadrunner-server/server/v6 v6.2.0 h1:nebp8Y2irbFonE5zR/NSN8ijWBOL4zd6g5y8LQw6sDs=
-github.com/roadrunner-server/server/v6 v6.2.0/go.mod h1:0q5Unvb/RIlgnf0xbE+PPWkq3OTe7DZ2qbj+Hkn3c1c=
+github.com/roadrunner-server/server/v6 v6.2.1 h1:dmBOhklfyV9p2flQvDe3o49Mc2TBGyMLQ/yJCj3x5Hg=
+github.com/roadrunner-server/server/v6 v6.2.1/go.mod h1:80eymtafcfHTrl6RfuKN53in2ciGmCBcxt5HM8o6ijo=
 github.com/roadrunner-server/tcplisten v1.7.0 h1:CIUy/pARV3I2tUhu5Truc9d/3ukcHNB2XdBUssRzft8=
 github.com/roadrunner-server/tcplisten v1.7.0/go.mod h1:MLOBst9PuiK3EE39VntIxRDu4xI46sa6xWJgjijez5c=
 github.com/rogpeppe/go-internal v1.16.0 h1:O9DK+vNMDVGLr2BeZqmpLeMjiMNkuXfcqntWbZV6S5g=
