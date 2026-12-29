@@ -1,11 +1,10 @@
 # Changelog
 
-## [6.0.2](https://github.com/roadrunner-server/informer/compare/v6.0.1...v6.0.2) (2026-12-29)
+## 6.0.2 (2026-12-29)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **deps:** update core RoadRunner dependencies ([b61aed9](https://github.com/roadrunner-server/informer/commit/b61aed9f5a5da2d37a0d672d4703d574912aef45))
+- 📦 **Dependencies**: Update `github.com/roadrunner-server/endure/v2` to `v2.7.3`, `github.com/roadrunner-server/pool/v2` to `v2.1.1`, `github.com/roadrunner-server/events` to `v1.1.1`, and refresh test dependencies.
 
 ## 6.0.1 (2026-12-23)
 
