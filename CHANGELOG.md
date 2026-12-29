@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.0.2](https://github.com/roadrunner-server/informer/compare/v6.0.1...v6.0.2) (2026-12-29)
+
+
+### Miscellaneous Chores
+
+* **deps:** update core RoadRunner dependencies ([b61aed9](https://github.com/roadrunner-server/informer/commit/b61aed9f5a5da2d37a0d672d4703d574912aef45))
+
 ## 6.0.1 (2026-12-23)
 
 ### 🎯 Core
